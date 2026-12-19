@@ -6,5 +6,6 @@
     "src/single_pivot/reproduce.py"
   ],
   "original_workspace_modified": false,
-  "verification_replays": []
+  "verification_replays": [],
+  "upstream_download_fallback": "When the raw GitHub endpoint fails, fetch the same file from the official GitHub contents API at the pinned commit. Preserve SHA-256 validation; no simulator or experiment logic changes."
 }
