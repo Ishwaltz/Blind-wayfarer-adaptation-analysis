@@ -1,0 +1,10 @@
+if lag0_turn_counter_deg <= 222.5:
+    if lag0_heading_error_deg <= -172.70507:
+        return 40
+    else:
+        if lag0_turn_counter_deg <= 87.5:
+            return 20
+        else:
+            return 30
+else:
+    return 30

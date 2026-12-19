@@ -1,0 +1,182 @@
+[
+  {
+    "item": "Table 4: 0\u20133",
+    "matched": true,
+    "computed": [
+      106,
+      28,
+      0,
+      78,
+      4.79
+    ],
+    "report": [
+      106,
+      28,
+      0,
+      78,
+      4.79
+    ]
+  },
+  {
+    "item": "Table 4: 4\u20137",
+    "matched": true,
+    "computed": [
+      372,
+      144,
+      2,
+      226,
+      1.03
+    ],
+    "report": [
+      372,
+      144,
+      2,
+      226,
+      1.03
+    ]
+  },
+  {
+    "item": "Table 4: 8\u201311",
+    "matched": true,
+    "computed": [
+      416,
+      152,
+      2,
+      262,
+      1.9
+    ],
+    "report": [
+      416,
+      152,
+      2,
+      262,
+      1.9
+    ]
+  },
+  {
+    "item": "Table 4: All with a retry",
+    "matched": true,
+    "computed": [
+      894,
+      324,
+      4,
+      566,
+      1.88
+    ],
+    "report": [
+      894,
+      324,
+      4,
+      566,
+      1.88
+    ]
+  },
+  {
+    "item": "Tables 4\u20135 accompanying counts",
+    "matched": true
+  },
+  {
+    "item": "Table 5 representative journeys",
+    "matched": true
+  },
+  {
+    "item": "Table 6: isolated_trunks",
+    "matched": true,
+    "computed": [
+      0.03,
+      6.6,
+      -0.41,
+      2.4,
+      -0.28,
+      4.0
+    ],
+    "report": [
+      0.03,
+      6.6,
+      -0.41,
+      2.4,
+      -0.28,
+      4.0
+    ]
+  },
+  {
+    "item": "Table 6: clustered_trunks",
+    "matched": true,
+    "computed": [
+      -1.24,
+      -8.2,
+      -0.78,
+      -2.3,
+      -0.97,
+      -4.8
+    ],
+    "report": [
+      -1.24,
+      -8.2,
+      -0.78,
+      -2.3,
+      -0.97,
+      -4.8
+    ]
+  },
+  {
+    "item": "Table 6: narrow_passages",
+    "matched": true,
+    "computed": [
+      1.2,
+      33.0,
+      -1.6,
+      -13.6,
+      -1.55,
+      -12.5
+    ],
+    "report": [
+      1.2,
+      33.0,
+      -1.6,
+      -13.6,
+      -1.55,
+      -12.5
+    ]
+  },
+  {
+    "item": "Table 6: concave_pockets",
+    "matched": true,
+    "computed": [
+      0.08,
+      8.4,
+      -0.25,
+      6.8,
+      -0.42,
+      3.1
+    ],
+    "report": [
+      0.08,
+      8.4,
+      -0.25,
+      6.8,
+      -0.42,
+      3.1
+    ]
+  },
+  {
+    "item": "Table 6: public_generator",
+    "matched": true,
+    "computed": [
+      -0.41,
+      8.0,
+      -2.2,
+      -21.9,
+      -2.13,
+      -22.5
+    ],
+    "report": [
+      -0.41,
+      8.0,
+      -2.2,
+      -21.9,
+      -2.13,
+      -22.5
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "events": true,
+  "training_events": true,
+  "held_out_layout_events": true,
+  "meaningful_safe_non30_oracle_fraction": true,
+  "oracle_mean_cycle_change": true,
+  "oracle_layout_clustered_95_interval": true,
+  "simple_tree_new_failures": true,
+  "simple_tree_mean_cycle_change": true,
+  "simple_tree_layout_clustered_95_interval": true
+}

@@ -1,0 +1,20 @@
+{
+  "events": 9987,
+  "training_events": 7987,
+  "held_out_layout_events": 2000,
+  "meaningful_safe_non30_oracle_fraction": 0.1935,
+  "oracle_mean_cycle_change": -70.604,
+  "oracle_layout_clustered_95_interval": [
+    -82.58981250000001,
+    -60.2569
+  ],
+  "simple_tree_new_failures": 1,
+  "simple_tree_mean_cycle_change": 11.634817408704352,
+  "simple_tree_layout_clustered_95_interval": [
+    1.437078124999999,
+    22.014203124999995
+  ],
+  "tree_rules": "|--- feature_1 <= 0.63\n|   |--- feature_9 <= 0.21\n|   |   |--- feature_11 <= 0.22\n|   |   |   |--- feature_2 <= -0.01\n|   |   |   |   |--- class: 25\n|   |   |   |--- feature_2 >  -0.01\n|   |   |   |   |--- class: 15\n|   |   |--- feature_11 >  0.22\n|   |   |   |--- feature_0 <= -0.95\n|   |   |   |   |--- class: 45\n|   |   |   |--- feature_0 >  -0.95\n|   |   |   |   |--- class: 35\n|   |--- feature_9 >  0.21\n|   |   |--- feature_2 <= 0.78\n|   |   |   |--- feature_3 <= 1.00\n|   |   |   |   |--- class: 10\n|   |   |   |--- feature_3 >  1.00\n|   |   |   |   |--- class: 15\n|   |   |--- feature_2 >  0.78\n|   |   |   |--- feature_0 <= -0.81\n|   |   |   |   |--- class: 50\n|   |   |   |--- feature_0 >  -0.81\n|   |   |   |   |--- class: 15\n|--- feature_1 >  0.63\n|   |--- feature_4 <= 0.99\n|   |   |--- feature_3 <= 1.00\n|   |   |   |--- feature_2 <= 1.00\n|   |   |   |   |--- class: 40\n|   |   |   |--- feature_2 >  1.00\n|   |   |   |   |--- class: 20\n|   |   |--- feature_3 >  1.00\n|   |   |   |--- feature_0 <= 0.03\n|   |   |   |   |--- class: 45\n|   |   |   |--- feature_0 >  0.03\n|   |   |   |   |--- class: 10\n|   |--- feature_4 >  0.99\n|   |   |--- feature_5 <= 0.50\n|   |   |   |--- feature_0 <= -0.00\n|   |   |   |   |--- class: 30\n|   |   |   |--- feature_0 >  -0.00\n|   |   |   |   |--- class: 35\n|   |   |--- feature_5 >  0.50\n|   |   |   |--- class: 50\n",
+  "proceed_to_evolution": true,
+  "go_no_go_rule": "Proceed when at least 5% of held-out events have a safe non-30 action reducing cycles by at least 5%, and the oracle layout-clustered interval is below zero."
+}

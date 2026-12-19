@@ -1,0 +1,74 @@
+{
+  "round1_simple_002_h1_s0": {
+    "scenarios": 640,
+    "layouts": 160,
+    "baseline_success": 640,
+    "policy_success": 640,
+    "new_failure": 0,
+    "rescue": 0,
+    "substantial_slowdown": 58,
+    "mean_cycle_change": 8.96875,
+    "cycle_change_95_interval": [
+      -14.887265625,
+      32.52015624999999
+    ],
+    "mean_path_change_px": -3.878125,
+    "mean_budgeted_cycle_change": 8.96875,
+    "completion_difference_95_interval": [
+      0.0,
+      0.0
+    ],
+    "upper95_fraction_layouts_with_any_new_failure": 0.018549134077503755,
+    "baseline_destination_completions": 632,
+    "policy_destination_completions": 638,
+    "passes_empirical_gate": false
+  },
+  "round1_forest_009_h2_s5": {
+    "scenarios": 640,
+    "layouts": 160,
+    "baseline_success": 640,
+    "policy_success": 640,
+    "new_failure": 0,
+    "rescue": 0,
+    "substantial_slowdown": 42,
+    "mean_cycle_change": -2.6296875,
+    "cycle_change_95_interval": [
+      -17.1599609375,
+      11.764023437499985
+    ],
+    "mean_path_change_px": -3.490625,
+    "mean_budgeted_cycle_change": -2.6296875,
+    "completion_difference_95_interval": [
+      0.0,
+      0.0
+    ],
+    "upper95_fraction_layouts_with_any_new_failure": 0.018549134077503755,
+    "baseline_destination_completions": 632,
+    "policy_destination_completions": 634,
+    "passes_empirical_gate": false
+  },
+  "round1_forest_007_h1_s0": {
+    "scenarios": 640,
+    "layouts": 160,
+    "baseline_success": 640,
+    "policy_success": 640,
+    "new_failure": 0,
+    "rescue": 0,
+    "substantial_slowdown": 54,
+    "mean_cycle_change": 11.7953125,
+    "cycle_change_95_interval": [
+      -7.166328125,
+      31.642382812499974
+    ],
+    "mean_path_change_px": 9.9640625,
+    "mean_budgeted_cycle_change": 11.7953125,
+    "completion_difference_95_interval": [
+      0.0,
+      0.0
+    ],
+    "upper95_fraction_layouts_with_any_new_failure": 0.018549134077503755,
+    "baseline_destination_completions": 632,
+    "policy_destination_completions": 636,
+    "passes_empirical_gate": false
+  }
+}

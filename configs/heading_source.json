@@ -1,0 +1,16 @@
+[
+  {
+    "source": "movement.npz",
+    "source_run": "coupled_public_init_e0337_t1_forest_pledge_h8100",
+    "sha256": "b3480c2268893047829cadfc28beca2dc9c43cb16c9cf72355afabda0ff27240",
+    "row": 144,
+    "note": "Second blocked collision_check while controller state is 0; before the first differing recovery angle."
+  },
+  {
+    "source": "movement.npz",
+    "source_run": "coupled_public_init_e0353_t0_forest_pledge_h8100",
+    "sha256": "6ea76a8ebb50e4e6b7aebf34b7fbf1d2d0c78b62b2bda984c8512cfc4ee44eab",
+    "row": 234,
+    "note": "Second blocked collision_check while controller state is 0; before the first differing recovery angle."
+  }
+]

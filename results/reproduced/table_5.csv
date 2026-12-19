@@ -1,0 +1,3 @@
+trial,layout,noise_trial,retries,first_side,first_forward_cycles,second_side,second_forward_cycles,heading_error_degrees,baseline_path_m,repeated_path_m,baseline_cycles,repeated_cycles
+837,337,1,22,left,34,left,9,60.179820013536016,204.3,148.95000000000002,3120,2353
+353,353,0,22,right,63,left,9,61.098636261995814,79.4,119.4,1362,1933

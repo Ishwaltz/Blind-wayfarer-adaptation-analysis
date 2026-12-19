@@ -1,0 +1,102 @@
+[
+  {
+    "layout_id": "training_public_generator_0000_g170000",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_public_generator_0000_g170000",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_public_generator_0001_g170001",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_public_generator_0001_g170001",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_isolated_trunks_0000_g180000",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_isolated_trunks_0000_g180000",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_isolated_trunks_0001_g180001",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_isolated_trunks_0001_g180001",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_clustered_trunks_0000_g190000",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_clustered_trunks_0000_g190000",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_clustered_trunks_0001_g190001",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_clustered_trunks_0001_g190001",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_narrow_passages_0000_g200000",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_narrow_passages_0000_g200000",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_narrow_passages_0001_g200001",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_narrow_passages_0001_g200001",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_concave_pockets_0000_g210000",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_concave_pockets_0000_g210000",
+    "trial": 1,
+    "exact": true
+  },
+  {
+    "layout_id": "training_concave_pockets_0001_g210001",
+    "trial": 0,
+    "exact": true
+  },
+  {
+    "layout_id": "training_concave_pockets_0001_g210001",
+    "trial": 1,
+    "exact": true
+  }
+]

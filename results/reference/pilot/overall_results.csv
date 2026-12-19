@@ -1,0 +1,7 @@
+controller,label,trials,escape_successes,destination_successes,new_destination_misses,destination_rescues,mean_cycles,mean_cycle_change,ci_low,ci_high,mean_path_px,mean_path_change_px,faster,tied,slower,pivot_count,non30_pivots
+fixed30,Original Forest-Pledge (30°),640,640,632,0,0,1136.3859375,0.0,0,0,1276.9390625,0.0,0,640,0,17322,0
+round1_simple_002_h1_s0,Simple learned rule,640,640,638,1,7,1145.3546875,8.96875,-15.6719140625,31.825078124999997,1273.0609375,-3.878125,156,7,477,20311,15873
+round1_forest_009_h2_s5,Learner: current + previous encounter,640,640,634,4,6,1133.75625,-2.6296875,-17.8641015625,11.346249999999996,1273.4484375,-3.490625,264,92,284,17304,4703
+round1_forest_007_h1_s0,Learner: current encounter only,640,640,636,2,6,1148.18125,11.7953125,-7.908359375000001,31.964999999999996,1286.903125,9.9640625,234,25,381,17744,11685
+fixed35,Fixed 35° (chosen on selection set),640,640,629,8,5,1143.284375,6.8984375,-11.0849609375,25.583125,1296.1765625,19.2375,325,43,272,16251,16251
+frequency_matched_random,Random angles (matched frequencies),640,640,632,4,4,1143.2140625,6.828125,-11.99921875,25.357226562499996,1285.240625,8.3015625,225,61,354,17706,5604

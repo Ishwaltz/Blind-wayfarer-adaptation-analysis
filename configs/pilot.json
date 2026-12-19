@@ -1,0 +1,33 @@
+{
+  "protocol": "adaptive-rule-discovery-v2-pilot-1",
+  "purpose": "Find an effective simple recovery-angle rule, identify helpful/harmful forest configurations, and establish the smallest tested selector information set if only a complex learner improves.",
+  "actions": [10,15,20,25,30,35,40,45,50],
+  "horizon": 8100,
+  "control_frequency_reference": 90,
+  "robot_width_px": 8,
+  "families": ["public_generator","isolated_trunks","clustered_trunks","narrow_passages","concave_pockets"],
+  "splits": {
+    "training": {"seed_offset": 170000, "counts": [120,30,30,30,30], "trials": 2},
+    "selection": {"seed_offset": 270000, "counts": [40,10,10,10,10], "trials": 2},
+    "validation": {"seed_offset": 370000, "counts": [80,20,20,20,20], "trials": 4},
+    "final": {"seed_offset": 460000, "counts": [500,125,125,125,125], "trials": 4}
+  },
+  "counterfactual": {"events_per_layout": 4, "future_noise_repeats": 6, "capture_trials": 2},
+  "learning": {
+    "history_lengths": [1,2,4,8],
+    "simple_depths": [1,2,3],
+    "forest_trees": 24,
+    "forest_depth": 8,
+    "minimum_leaf_events": 12,
+    "independent_seeds": [73103,73151,73211],
+    "minimum_predicted_saving_cycles": [0,5,20],
+    "max_full_journey_models": 18,
+    "information_ablation_full_journey_limit": 16
+  },
+  "bootstrap_replicates": 2000,
+  "success_definition": "Original simulator escape: destination line or other boundary exit. Destination-line completion is also reported separately.",
+  "claim_gate": "No observed new failures against fixed 30; upper 95% layout-clustered mean cycle-difference bound below zero. Report reliability uncertainty; this is not a universal safety guarantee.",
+  "final_policy_selection": "Choose on selection layouts; validation is a pilot gate. Final layouts are untouched until a frozen candidate passes the pilot gate.",
+  "evolution": "No automatic large evolutionary search in the pilot; supervised action-outcome learning and directly deployable small rules are evaluated first.",
+  "timing": "Control cycles are primary. cycles/90 is a legacy reference conversion, not calibrated physical robot time."
+}

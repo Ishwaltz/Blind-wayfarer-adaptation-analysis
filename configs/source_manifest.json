@@ -1,0 +1,303 @@
+[
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_353/map.png",
+    "source_sha256": "adbdab2db825a99d6c25db9b6bbbd380ca65bb98f049480e9b2a81ce74a38c67",
+    "destination": "data/demo/seed_353/map.png",
+    "destination_sha256": "adbdab2db825a99d6c25db9b6bbbd380ca65bb98f049480e9b2a81ce74a38c67",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_353/geometry.json",
+    "source_sha256": "50428f558f6e5dd7e0ba31e1a482217d6241e5c3e79d1bcd1cdc7d13557833b9",
+    "destination": "data/demo/seed_353/geometry.json",
+    "destination_sha256": "50428f558f6e5dd7e0ba31e1a482217d6241e5c3e79d1bcd1cdc7d13557833b9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_353/source_baseline_metrics.json",
+    "source_sha256": "6bed635a82869ef9e1872bb43e66cbc63165c8d08d3405ec5d27ed913075e79e",
+    "destination": "data/demo/seed_353/source_baseline_metrics.json",
+    "destination_sha256": "6bed635a82869ef9e1872bb43e66cbc63165c8d08d3405ec5d27ed913075e79e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_353/source_checkpoints.pkl.gz",
+    "source_sha256": "98230d80ff99d181b3f0346a5c6991e1206778651ec18dbf0ffb5d7e4250ba9e",
+    "destination": "data/demo/seed_353/source_checkpoints.pkl.gz",
+    "destination_sha256": "98230d80ff99d181b3f0346a5c6991e1206778651ec18dbf0ffb5d7e4250ba9e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_837/map.png",
+    "source_sha256": "97d0b7268fa89f9127b56e3612e4006feb9669401ee3e82784a8c30c4771d0f3",
+    "destination": "data/demo/seed_837/map.png",
+    "destination_sha256": "97d0b7268fa89f9127b56e3612e4006feb9669401ee3e82784a8c30c4771d0f3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_837/geometry.json",
+    "source_sha256": "902d2e922348ea0f1be72f69df6ac8783ac578ea135c2014d262d7f630091b9b",
+    "destination": "data/demo/seed_837/geometry.json",
+    "destination_sha256": "902d2e922348ea0f1be72f69df6ac8783ac578ea135c2014d262d7f630091b9b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_837/source_baseline_metrics.json",
+    "source_sha256": "98f715dd4c9d0a63cf893a6f05be84baaa7c5c2d400a289ba13ea644885e78eb",
+    "destination": "data/demo/seed_837/source_baseline_metrics.json",
+    "destination_sha256": "98f715dd4c9d0a63cf893a6f05be84baaa7c5c2d400a289ba13ea644885e78eb",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/environments/seed_837/source_checkpoints.pkl.gz",
+    "source_sha256": "8acb242745e1382673c4782230e88daa2a0a626f4cf7ff107eae4a2665a77a34",
+    "destination": "data/demo/seed_837/source_checkpoints.pkl.gz",
+    "destination_sha256": "8acb242745e1382673c4782230e88daa2a0a626f4cf7ff107eae4a2665a77a34",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests_AT1_2/results/trajectories.pkl",
+    "source_sha256": "9c1c128dff29d15810551f78ccabcea2eb9309cc035bfe8210dd48112458b7af",
+    "destination": "results/reference/trajectory_353.csv",
+    "destination_sha256": "3e71a3e501e6d76322621c7af679d869fe757004d44351774c0917cdf52e527a",
+    "transformation": "Extract two selected trajectories to CSV; preserve every cycle and coordinate, rename controller labels."
+  },
+  {
+    "source": "Adaptive_Turning_Tests_AT1_2/results/trajectories.pkl",
+    "source_sha256": "9c1c128dff29d15810551f78ccabcea2eb9309cc035bfe8210dd48112458b7af",
+    "destination": "results/reference/trajectory_837.csv",
+    "destination_sha256": "4c58fd1d0d9fcbfdf1aec9ae0963b393a3b1c3133f3992630a4b9f3f14d290b8",
+    "transformation": "Extract two selected trajectories to CSV; preserve every cycle and coordinate, rename controller labels."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/engine.py",
+    "source_sha256": "c94230942b79b564fc624e8ce1132c828b73f21d3fb6dea3c546dfd60569b6ff",
+    "destination": "src/pilot/engine.py",
+    "destination_sha256": "faed4bc7609805e167d3398d93ad4c4a1c6b9f1b407664caf7abfe862e6e31b9",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/learning.py",
+    "source_sha256": "045808f134ec5c981182fb108047937efc057e42460f8e6b8fdf09947946bbaf",
+    "destination": "src/pilot/learning.py",
+    "destination_sha256": "045808f134ec5c981182fb108047937efc057e42460f8e6b8fdf09947946bbaf",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/run_pilot.py",
+    "source_sha256": "bc9420a957f7a904675f32ffa77d55d3fd19cb8ce88cf498e6ab108d63819f70",
+    "destination": "src/pilot/run_pilot.py",
+    "destination_sha256": "d131f5ceb87e3bae4302225557af8542f872c36189e5a4fe11369e99e6c75332",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/config.json",
+    "source_sha256": "9aade1ce91d931fcd06fd5b0a5e0a02772b2b47e0350c290d5b7cd18812020dc",
+    "destination": "configs/pilot.json",
+    "destination_sha256": "9aade1ce91d931fcd06fd5b0a5e0a02772b2b47e0350c290d5b7cd18812020dc",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/requirements.txt",
+    "source_sha256": "3c2304f7ae35cf5170f65dc767545a1a0f0ce7ad7e824f9620087cb57a5663ba",
+    "destination": "requirements.txt",
+    "destination_sha256": "3c2304f7ae35cf5170f65dc767545a1a0f0ce7ad7e824f9620087cb57a5663ba",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/vendor/maze_generator.py",
+    "source_sha256": "12df7aa879fe7b09dd52f42614b959392f416287e743cdc149384e5ada01ae48",
+    "destination": "src/pilot/vendor/maze_generator.py",
+    "destination_sha256": "c65000f86c5c853a7dd4be66d928afc0514bc5707252ff095e5db0f35c84719b",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/vendor/controllers.py",
+    "source_sha256": "d335f7e2a416e97daae76ebc3fb671b5ebcb36d2040a670f36b732558c141706",
+    "destination": "src/pilot/vendor/controllers.py",
+    "destination_sha256": "e4ab7d04ee4225cf88728d7a54878366c302a5c4b71c6ac85d8aacf8e7c96fc3",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/vendor/simulator_core.py",
+    "source_sha256": "4c12b32d4587836b5d240e1130fdc9237dab03cf5780ea0fcf3ae63ff169910a",
+    "destination": "src/pilot/vendor/simulator_core.py",
+    "destination_sha256": "4c12b32d4587836b5d240e1130fdc9237dab03cf5780ea0fcf3ae63ff169910a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/summary.json",
+    "source_sha256": "c4b3cffa4b13563fb87e4f682527ee772760378356e741f15b43183c0e0ad37b",
+    "destination": "results/reference/pilot/summary.json",
+    "destination_sha256": "ee682e246e3c39e2c644c0157a1e6c2768c46b766cdf0f1b33b875fe85b6054a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/frozen_selection.json",
+    "source_sha256": "83341aa495dd00e48e3b75c71bbb72bb376d84a0d076f27297a14a044d2148b9",
+    "destination": "results/reference/pilot/frozen_selection.json",
+    "destination_sha256": "46379f50461e350d7b6fa7ec3fc727004f06641922043dd1cacd4900ee816668",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/baseline_equivalence.json",
+    "source_sha256": "26e09f8f8983a2d54373c021f236f867ad1c89a0372a3eb724c9369b21f9ec70",
+    "destination": "results/reference/pilot/baseline_equivalence.json",
+    "destination_sha256": "26e09f8f8983a2d54373c021f236f867ad1c89a0372a3eb724c9369b21f9ec70",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/analysis/overall_results.csv",
+    "source_sha256": "e4d91b021e1d72f06135d3e3ee83c099da07ba5ecf7fd515ab86613d9e70023a",
+    "destination": "results/reference/pilot/overall_results.csv",
+    "destination_sha256": "e4d91b021e1d72f06135d3e3ee83c099da07ba5ecf7fd515ab86613d9e70023a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/analysis/forest_results.csv",
+    "source_sha256": "08e723cc6279acf3cab2c861add8c82e7a75f1f71857f4486eda430d6793e30e",
+    "destination": "results/reference/pilot/forest_results.csv",
+    "destination_sha256": "08e723cc6279acf3cab2c861add8c82e7a75f1f71857f4486eda430d6793e30e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/models_round1/simple_002_h1_s0.pkl",
+    "source_sha256": "7e112f0479ce1f304e96cd68e055c05fc140305181db9e7ab136909cae320208",
+    "destination": "results/reference/pilot/models_round1/simple_002_h1_s0.pkl",
+    "destination_sha256": "7e112f0479ce1f304e96cd68e055c05fc140305181db9e7ab136909cae320208",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/models_round1/forest_009_h2_s5.pkl",
+    "source_sha256": "c910c82cbe42c130ba6591a76ca6623b7783e8020127d8e7dbcd92b70faec37e",
+    "destination": "results/reference/pilot/models_round1/forest_009_h2_s5.pkl",
+    "destination_sha256": "c910c82cbe42c130ba6591a76ca6623b7783e8020127d8e7dbcd92b70faec37e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/models_round1/forest_007_h1_s0.pkl",
+    "source_sha256": "640ad2dc120dfe5596bd08a267437d64809434ff5c18334107f75abce63e106d",
+    "destination": "results/reference/pilot/models_round1/forest_007_h1_s0.pkl",
+    "destination_sha256": "640ad2dc120dfe5596bd08a267437d64809434ff5c18334107f75abce63e106d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/candidate_simple_rule/rule.json",
+    "source_sha256": "397f0f26529c7f8139a98a0d59d5d36738a9f29836f717110a3e1048fb61ffa7",
+    "destination": "results/reference/pilot/extracted_rule/rule.json",
+    "destination_sha256": "397f0f26529c7f8139a98a0d59d5d36738a9f29836f717110a3e1048fb61ffa7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/candidate_simple_rule/rule.txt",
+    "source_sha256": "74bdf10464ec675d1e85f87b4f0702b7e223e9397eab23197a7ac01f82890673",
+    "destination": "results/reference/pilot/extracted_rule/rule.txt",
+    "destination_sha256": "74bdf10464ec675d1e85f87b4f0702b7e223e9397eab23197a7ac01f82890673",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_rule_discovery_v2/results/pilot/candidate_simple_rule/rule.py",
+    "source_sha256": "80220b2b71f8bd974663c4edb0ba90e8a0e93e461f0d3b84468a4d222690fbf8",
+    "destination": "results/reference/pilot/extracted_rule/rule.py",
+    "destination_sha256": "80220b2b71f8bd974663c4edb0ba90e8a0e93e461f0d3b84468a4d222690fbf8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/results/counterfactual/events.jsonl",
+    "source_sha256": "4c07b6a7b36fcfadd7298151ebc72b039a0c9fdb4d19af3a28b7ad9da957b5f5",
+    "destination": "results/reference/single_pivot/events.jsonl",
+    "destination_sha256": "4c07b6a7b36fcfadd7298151ebc72b039a0c9fdb4d19af3a28b7ad9da957b5f5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/results/counterfactual/branches.jsonl",
+    "source_sha256": "1cd12a5c88eb1e03ce50a51282e88bbdb864a01d7272fbcd54fc1d855dbf9551",
+    "destination": "results/reference/single_pivot/branches.jsonl",
+    "destination_sha256": "1cd12a5c88eb1e03ce50a51282e88bbdb864a01d7272fbcd54fc1d855dbf9551",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/results/counterfactual/summary.json",
+    "source_sha256": "cc5cfde56559953d7650721ceaa2869fcb039b16b9a22f5bc06a555171a92640",
+    "destination": "results/reference/single_pivot/summary.json",
+    "destination_sha256": "cc5cfde56559953d7650721ceaa2869fcb039b16b9a22f5bc06a555171a92640",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/counterfactual.py",
+    "source_sha256": "19d56d0604338643d2eece433f000a0fc12eadaa8880f4740f61b67953368cad",
+    "destination": "src/single_pivot/counterfactual.py",
+    "destination_sha256": "19d56d0604338643d2eece433f000a0fc12eadaa8880f4740f61b67953368cad",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/experiment.py",
+    "source_sha256": "61c8fa98a087e5c0045cf9573c68e982ef3b7a0f48788fa23d3b4299d011f6e6",
+    "destination": "src/single_pivot/experiment.py",
+    "destination_sha256": "05854f52be29034812eabb3c0ae58b87e7bd95a51bd6361d9d3981e23821dcea",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/policy.py",
+    "source_sha256": "5fc8ecef2769a0b22ae7d4a55c2c3b7e47bf0719a955002cdfc55d78eeae2333",
+    "destination": "src/single_pivot/policy.py",
+    "destination_sha256": "5fc8ecef2769a0b22ae7d4a55c2c3b7e47bf0719a955002cdfc55d78eeae2333",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/simulator_core.py",
+    "source_sha256": "4c12b32d4587836b5d240e1130fdc9237dab03cf5780ea0fcf3ae63ff169910a",
+    "destination": "src/single_pivot/simulator_core.py",
+    "destination_sha256": "4c12b32d4587836b5d240e1130fdc9237dab03cf5780ea0fcf3ae63ff169910a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/controllers.py",
+    "source_sha256": "d335f7e2a416e97daae76ebc3fb671b5ebcb36d2040a670f36b732558c141706",
+    "destination": "src/single_pivot/controllers.py",
+    "destination_sha256": "d335f7e2a416e97daae76ebc3fb671b5ebcb36d2040a670f36b732558c141706",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/maze_generator.py",
+    "source_sha256": "12df7aa879fe7b09dd52f42614b959392f416287e743cdc149384e5ada01ae48",
+    "destination": "src/single_pivot/maze_generator.py",
+    "destination_sha256": "b4257fa215c2840a8cb42e92dbc9ae1b2a59e3afae6fe41c0158a34d6c4ebf7d",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/evolutionary_discovery/config.json",
+    "source_sha256": "4257ae56f17dc49cde0aea63ef83c04a23eb66be37587e2be0c58922c4a9bcc2",
+    "destination": "configs/single_pivot.json",
+    "destination_sha256": "4257ae56f17dc49cde0aea63ef83c04a23eb66be37587e2be0c58922c4a9bcc2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed30.json",
+    "source_sha256": "b9ebc3a423bd02911ee9e0ef6fa79550f903d4d870cd4d958454fb5a5268e19a",
+    "destination": "results/reference/evolved/final/fixed30.json",
+    "destination_sha256": "b9ebc3a423bd02911ee9e0ef6fa79550f903d4d870cd4d958454fb5a5268e19a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/distilled_h1_d3_balanced.json",
+    "source_sha256": "4c9bbe666a401ae6ce0b43904e5e30f566b7920be47b5499794b17eaa8a53b5f",
+    "destination": "results/reference/evolved/final/distilled_h1_d3_balanced.json",
+    "destination_sha256": "4c9bbe666a401ae6ce0b43904e5e30f566b7920be47b5499794b17eaa8a53b5f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/fixed30.json",
+    "source_sha256": "f7c837f4a8150edaef1c204544ae56162652288d6f6c66c916b5a28e3a9d54f5",
+    "destination": "results/reference/evolved/information_confirmation/fixed30.json",
+    "destination_sha256": "f7c837f4a8150edaef1c204544ae56162652288d6f6c66c916b5a28e3a9d54f5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/distilled_h1_d3_balanced.json",
+    "source_sha256": "d9c24e5272c0dd05db7ea482f7b120aa9d250cbafd2054b8f2011d9621893cf0",
+    "destination": "results/reference/evolved/information_confirmation/distilled_h1_d3_balanced.json",
+    "destination_sha256": "d9c24e5272c0dd05db7ea482f7b120aa9d250cbafd2054b8f2011d9621893cf0",
+    "transformation": "byte-for-byte copy"
+  }
+]

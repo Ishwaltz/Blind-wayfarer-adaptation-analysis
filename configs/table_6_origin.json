@@ -1,0 +1,38 @@
+{
+  "origin_repository": "https://github.com/Sharon-codes/blind-wayfarer-evolved-turning",
+  "policy": "distilled_h1_d3_balanced",
+  "public_name": "Extracted depth-three tree",
+  "data": "results/reference/evolved/{final,information_confirmation}/*.json",
+  "comparison_population": "paired destination arrivals; pilot uses paired escapes",
+  "record_identity": "layout_id and trial",
+  "source_hashes": [
+    {
+      "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed30.json",
+      "source_sha256": "b9ebc3a423bd02911ee9e0ef6fa79550f903d4d870cd4d958454fb5a5268e19a",
+      "destination": "results/reference/evolved/final/fixed30.json",
+      "destination_sha256": "b9ebc3a423bd02911ee9e0ef6fa79550f903d4d870cd4d958454fb5a5268e19a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/distilled_h1_d3_balanced.json",
+      "source_sha256": "4c9bbe666a401ae6ce0b43904e5e30f566b7920be47b5499794b17eaa8a53b5f",
+      "destination": "results/reference/evolved/final/distilled_h1_d3_balanced.json",
+      "destination_sha256": "4c9bbe666a401ae6ce0b43904e5e30f566b7920be47b5499794b17eaa8a53b5f",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/fixed30.json",
+      "source_sha256": "f7c837f4a8150edaef1c204544ae56162652288d6f6c66c916b5a28e3a9d54f5",
+      "destination": "results/reference/evolved/information_confirmation/fixed30.json",
+      "destination_sha256": "f7c837f4a8150edaef1c204544ae56162652288d6f6c66c916b5a28e3a9d54f5",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/distilled_h1_d3_balanced.json",
+      "source_sha256": "d9c24e5272c0dd05db7ea482f7b120aa9d250cbafd2054b8f2011d9621893cf0",
+      "destination": "results/reference/evolved/information_confirmation/distilled_h1_d3_balanced.json",
+      "destination_sha256": "d9c24e5272c0dd05db7ea482f7b120aa9d250cbafd2054b8f2011d9621893cf0",
+      "transformation": "byte-for-byte copy"
+    }
+  ]
+}

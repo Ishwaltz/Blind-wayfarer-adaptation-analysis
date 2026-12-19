@@ -1,0 +1,13 @@
+{
+  "paired_escapes": 997,
+  "without_retry": 103,
+  "layouts_with_two_pairs": 498,
+  "mixed_direction_layouts": 196,
+  "shared_cue_trials": 60,
+  "shared_cue_layouts": 57,
+  "shared_cue_shorter": 23,
+  "shared_cue_longer": 37,
+  "first_also_left": 20,
+  "first_also_left_shorter": 9,
+  "first_also_left_longer": 11
+}
